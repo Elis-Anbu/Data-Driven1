@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test  name="Test1">
+ <parameter name="id" value="elispushpam24@gmial.com"></parameter>
+  <parameter name="password" value="06111995"></parameter>
+  <parameter name="tagName" value="a"></parameter>
+    <classes>
+      <class name="Facebook.Task.InputTask"/>
+    </classes>
+  </test> <!-- VerifyInputs -->
+  
+  
+  
+  
+  <test  name="Test2">
+ <parameter name="id" value="elisPushpam24@gmial.com"></parameter>
+  <parameter name="password" value="637489485"></parameter>
+  <parameter name="tagName" value="a"></parameter>
+    <classes>
+      <class name="Facebook.Task.InputTask"/>
+    </classes>
+  </test> <!-- VerifyInputs -->
+  
+  
+  
+  <test  name="Test3">
+ <parameter name="id" value="   "></parameter>
+  <parameter name="password" value="06111996"></parameter>
+  <parameter name="tagName" value="a"></parameter>
+    <classes>
+      <class name="Facebook.Task.InputTask"/>
+    </classes>
+  </test> <!-- VerifyInputs -->
+</suite> <!-- Suite -->
+
+
+

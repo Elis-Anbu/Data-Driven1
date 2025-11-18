@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test1(failed)">
+    <parameter name="password" value="06111995"/>
+    <parameter name="id" value="elispushpam24@gmial.com"/>
+    <parameter name="tagName" value="a"/>
+    <classes>
+      <class name="Facebook.Task.InputTask">
+        <methods>
+          <include name="launch"/>
+          <include name="close"/>
+          <include name="inputfield"/>
+        </methods>
+      </class> <!-- Facebook.Task.InputTask -->
+    </classes>
+  </test> <!-- Test1(failed) -->
+  <test thread-count="5" name="Test2(failed)">
+    <parameter name="password" value="637489485"/>
+    <parameter name="id" value="elisPushpam24@gmial.com"/>
+    <parameter name="tagName" value="a"/>
+    <classes>
+      <class name="Facebook.Task.InputTask">
+        <methods>
+          <include name="launch"/>
+          <include name="close"/>
+          <include name="inputfield"/>
+        </methods>
+      </class> <!-- Facebook.Task.InputTask -->
+    </classes>
+  </test> <!-- Test2(failed) -->
+  <test thread-count="5" name="Test3(failed)">
+    <parameter name="password" value="06111996"/>
+    <parameter name="id" value="   "/>
+    <parameter name="tagName" value="a"/>
+    <classes>
+      <class name="Facebook.Task.InputTask">
+        <methods>
+          <include name="launch"/>
+          <include name="close"/>
+          <include name="inputfield"/>
+        </methods>
+      </class> <!-- Facebook.Task.InputTask -->
+    </classes>
+  </test> <!-- Test3(failed) -->
+</suite> <!-- Failed suite [Suite] -->

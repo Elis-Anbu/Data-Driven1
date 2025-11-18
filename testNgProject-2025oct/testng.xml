@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="Tutorial.TestNg.FacebookLogin"/>
+      <class name="Tutorial.TestNg.Testpriority"/>
+      <class name="Tutorial.TestNg.NewTest"/>
+      <class name="Tutorial.TestNg.Fblogin"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
